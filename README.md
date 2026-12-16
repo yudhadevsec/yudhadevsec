@@ -2,7 +2,7 @@
 
 Cybersecurity student at Politeknik Negeri Batam, focused on SOC and Blue Team work, with a direction toward AI Security and cloud security.
 
-I build and test detection in a homelab: host and network telemetry, Wazuh, Sysmon, Sigma rules, and small security automation in Python.
+I build with a small team and test detection in a homelab: host and network telemetry, Wazuh, Sysmon, Sigma rules, and small security automation in Python.
 
 ### Featured Projects
 
